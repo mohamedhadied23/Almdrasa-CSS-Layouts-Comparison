@@ -13,9 +13,9 @@ This repository demonstrates the evolution of web layouts by building the same "
 * Responsive Design Principles
 
 ## 📸 Preview Images
-- **Float/Standard:** ![Float](./assets/css3.jpg)
-- **Flexbox:** ![Flexbox](./assets/flexbox.jpg)
-- **Grid:** ![Grid](./assets/css%20gird.jpg)
+- **Float/Standard:** ![Float]("D:\الدفعة الرابعة\تسليماتي\3- CSS Laayouts Projects\Almdrasa-CSS-Layouts-Comparison\Floats\css3.jpg")
+- **Flexbox:** ![Flexbox]("D:\الدفعة الرابعة\تسليماتي\3- CSS Laayouts Projects\Almdrasa-CSS-Layouts-Comparison\Flexbox\flexbox.jpg")
+- **Grid:** ![Grid]("D:\الدفعة الرابعة\تسليماتي\3- CSS Laayouts Projects\Almdrasa-CSS-Layouts-Comparison\CSS Grid\css gird.jpg")
 
 ---
 *Created by [Moh] - Aspiring Cybersecurity & Web Developer.*
